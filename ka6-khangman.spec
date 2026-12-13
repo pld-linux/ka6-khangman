@@ -1,18 +1,18 @@
 #
 # Conditional build:
 %bcond_with	tests		# build with tests
-%define		kdeappsver	26.08.3
+%define		kdeappsver	26.12.0
 %define		kframever	5.94.0
 %define		qtver		5.15.2
 %define		kaname		khangman
 Summary:	khangman
 Name:		ka6-%{kaname}
-Version:	26.08.3
+Version:	26.12.0
 Release:	1
 License:	GPL v2+/LGPL v2.1+
 Group:		X11/Applications/Games
 Source0:	https://download.kde.org/stable/release-service/%{kdeappsver}/src/%{kaname}-%{version}.tar.xz
-# Source0-md5:	c1aa23e12a3bcf8e57d669f5da842bdc
+# Source0-md5:	00db97b06d8bc251c22083ac2bf82e3d
 URL:		http://www.kde.org/
 BuildRequires:	Qt6Core-devel >= %{qtver}
 BuildRequires:	Qt6Gui-devel >= 5.11.1
@@ -119,19 +119,20 @@ rm -rf $RPM_BUILD_ROOT
 %{_iconsdir}/hicolor/*x*/apps/khangman.png
 %{_iconsdir}/hicolor/scalable/apps/khangman.svgz
 %{_datadir}/khangman
-%lang(ca) %{_mandir}/ca/man6/khangman.6*
-%lang(de) %{_mandir}/de/man6/khangman.6*
-%lang(es) %{_mandir}/es/man6/khangman.6*
-%lang(et) %{_mandir}/et/man6/khangman.6*
-%lang(it) %{_mandir}/it/man6/khangman.6*
-%lang(C) %{_mandir}/man6/khangman.6*
-%lang(nl) %{_mandir}/nl/man6/khangman.6*
-%lang(pt) %{_mandir}/pt/man6/khangman.6*
-%lang(pt_BR) %{_mandir}/pt_BR/man6/khangman.6*
-%lang(ru) %{_mandir}/ru/man6/khangman.6*
-%lang(sv) %{_mandir}/sv/man6/khangman.6*
-%lang(uk) %{_mandir}/uk/man6/khangman.6*
-%lang(fr) %{_mandir}/fr/man6/khangman.6*
-%lang(sl) %{_mandir}/sl/man6/khangman.6*
+%{_mandir}/ar/man6/khangman.6*
+%{_mandir}/ca/man6/khangman.6*
+%{_mandir}/de/man6/khangman.6*
+%{_mandir}/es/man6/khangman.6*
+%{_mandir}/et/man6/khangman.6*
+%{_mandir}/it/man6/khangman.6*
+%{_mandir}/man6/khangman.6*
+%{_mandir}/nl/man6/khangman.6*
+%{_mandir}/pt/man6/khangman.6*
+%{_mandir}/pt_BR/man6/khangman.6*
+%{_mandir}/ru/man6/khangman.6*
+%{_mandir}/sv/man6/khangman.6*
+%{_mandir}/uk/man6/khangman.6*
+%{_mandir}/fr/man6/khangman.6*
+%{_mandir}/sl/man6/khangman.6*
 %{_datadir}/metainfo/org.kde.khangman.appdata.xml
 %{_datadir}/knsrcfiles/khangman.knsrc
